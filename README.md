@@ -1,58 +1,36 @@
 <div dir="rtl" align="center">
 
+<!-- ═══════════ العنوان الناري ═══════════ -->
+
 # 🔥 ══════════ Z E D H E L L K I N G ══════════ 🔥
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Gothic+Regular&size=52&pause=800&color=FF0000&center=true&vCenter=true&random=false&width=900&height=90&lines=Z+e+d+h+e+l+l+k+i+n+g" alt="Zedhellking" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=ZEDHELLKING&fontSize=68&fontColor=ffffff&fontAlignY=38&desc=THE%20DARK%20KING%20IS%20AWAKE%20%E2%9A%A1&descAlignY=62&descSize=18&animation=fadeIn&stroke=ff4500&strokeWidth=2&fill=fade&reversal=false&gradient=FF4500,FF0000,FF8C00" alt="ZEDHELLKING — نار وتوهج" width="100%" />
 
-## 🔥 `Z E D H E L L K I N G` 🔥
+<!-- الدودة النارية المتحركة — تتزحف بين حروف الاسم وتضيء -->
 
-### ⚡ 𝕋ℍ𝔼 𝔻𝔸ℝ𝕂 𝕂𝕀ℕ𝔾 𝕀𝕊 𝔸𝕎𝔸𝕂𝔼 ⚡
+### 🐍 **الدودة النارية — تزحف بين حروف الاسم وتُضيء** 🐍
 
----
-
-### 🐍 **الدودة النارية — تزحف بين حروف الاسم** 🐍
+<img src="https://readme-typing-svg.herokuapp.com?font=Gothic&size=46&pause=500&color=FF4500&center=true&vCenter=true&multiline=true&repeat=true&width=880&height=130&lines=Z+%F0%9F%90%8D+E+%F0%9F%90%8D+D+%F0%9F%90%8D+H+%F0%9F%90%8D+E+%F0%9F%90%8D+L+%F0%9F%90%8D+L+%F0%9F%90%8D+K+%F0%9F%90%8D+I+%F0%9F%90%8D+N+%F0%9F%90%8D+G;Z+s%E2%80%8B+E+s%E2%80%8B+D+s%E2%80%8B+H+s%E2%80%8B+E+s%E2%80%8B+L+s%E2%80%8B+L+s%E2%80%8B+K+s%E2%80%8B+I+s%E2%80%8B+N+s%E2%80%8B+G;ZEDHELLKING+%F0%9F%94%A5+%F0%9F%94%A5+%F0%9F%94%A5" alt="الدودة النارية تتزحف بين حروف ZEDHELLKING" />
 
 ```text
-                ═══ ══ ═ ≡ ≡ s̾ ≡ ≡ ═ ══ ═══
-𝗭═≡s≡═𝗘═≡s≡═𝗗═≡s≡═𝗛═≡s≡═𝗘═≡s≡═𝗟═≡s≡═𝗟═≡s≡═𝗞═≡s≡═𝗜═≡s≡═𝗡═≡s≡═𝗚═≡s≡═
+      🐛 ≺≡≡≡≡≡≡▄▀▀▀▀▀▀▄🔥        ← الدودة تزحف... والنار تشتعل
+       ═════ ≈≈≈≈ ‗‗‗‗‗‗‗‗ ≈≈≈≈ ═════
 𝗭⃰⃝🐍𝗘⃰⃝🐍𝗗⃰⃝🐍𝗛⃰⃝🐍𝗘⃰⃝🐍𝗟⃰⃝🐍𝗟⃰⃝🐍𝗞⃰⃝🐍𝗜⃰⃝🐍𝗡⃰⃝🐍𝗚⃰⃝
   Z 🐍 E 🐍 D 🐍 H 🐍 E 🐍 L 🐍 L 🐍 K 🐍 I 🐍 N 🐍 G
-             🐛 ≺≡≡≡≡≡≡▄▀▀▀▀▀▀▄ 🔥
-              ═════ ≈≈≈≈ ‗‗‗‗‗‗‗‗ ≈≈≈≈ ═════
 ```
 
----
-
-## 🔥 IGNITION — THE FIRE BANNER 🔥
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&text=ZEDHELLKING&fontSize=70&fontColor=fff&fontAlignY=35&desc=THE%20DARK%20KING%20IS%20AWAKE&descAlignY=60&descSize=20&animation=fadeIn&stroke=ff4d00&strokeWidth=2&fill=fade&gradient=red&gradient=FF4500,FF0000,FF8C00,FFD700&t=ZEDHELLKING-FIRE" alt="ZEDHELLKING fire banner" width="100%" />
-
-<div align="center">
-
-**⚡ Z E D H E L L K I N G ⚡**
-**🖤 𝗧𝗵𝗲 𝗗𝗮𝗿𝗸 𝗞𝗶𝗻𝗴 — 𝗧𝗵𝗲 𝗙𝗶𝗿𝗲 𝗡𝗲𝘃𝗲𝗿 𝗗𝗶𝗲𝘀 🖤**
-
-```
-░F░I░R░E░ ░I░N░ ░T░H░E░ ░D░A░R░K░ 🔥
-   🔥 𝐁𝐔𝐑𝐍 𝐁𝐑𝐈𝐆𝐇𝐓 𝐎𝐑 𝐃𝐎𝐍'𝐓 𝐁𝐔𝐑𝐍 🔥
-        ═══ 🔥 ⚡ 👑 ⚡ 🔥 ═══
-```
+### ⚡ 𝕋ℍ𝔼 𝔻𝔸ℝ𝕂 𝕂𝕀ℕ𝔾 𝕀𝕊 𝔸𝕎𝔸𝕂𝔼 ⚡
 
 ![Node.js](https://img.shields.io/badge/Node.js-18%2B-FF4500?style=for-the-badge&logo=node.js&logoColor=white&labelColor=1a1a1a)
 ![Messenger](https://img.shields.io/badge/Messenger-Bot-FF0000?style=for-the-badge&logo=messenger&logoColor=white&labelColor=1a1a1a)
 ![Railway](https://img.shields.io/badge/Railway-Deployed-FF8C00?style=for-the-badge&logo=railway&logoColor=white&labelColor=1a1a1a)
 ![Arabic](https://img.shields.io/badge/Commands-العربية-FFD700?style=for-the-badge&labelColor=1a1a1a)
 
-**English:** ZEDHELLKING is a multi-account Facebook Messenger group bot.
-It pins and guards group images, spams stylized "newspapers", protects nicknames
-and group names, auto-replies, downloads YouTube songs, greets new members,
-and runs every command in Arabic — all accounts run at once on Railway.
-
-*The Hellking is awake. The fire never sleeps.* 🔥
-
 </div>
 
 ---
+
+<div dir="rtl">
 
 ## ⚔️ مَن هذا الوحش؟
 
@@ -61,6 +39,16 @@ and runs every command in Arabic — all accounts run at once on Railway.
 ليحمي صورها، ويسخر جيوشه، ويرد على الأعداء... بلا رحمة.
 
 > **𝐓𝐡𝐞 𝐊𝐢𝐧𝐠 𝐨𝐟 𝐇𝐞𝐥𝐥 𝐇𝐚𝐬 𝐑𝐞𝐭𝐮𝐫𝐧𝐞𝐝** 👑
+
+### 🌟 أبرز قوى الوحش
+
+- 🔢 **حسابات متعددة تُدار بذكاء**: شغّل 15 حساباً أو أكثر في نفس المجموعات — كل حساب له حالته وحالته وحالاته المستقلة تماماً، بلا تداخل ولا صراع.
+- 🎯 **توجيه بالمنشن**: منشن البوت الذي تريد أن ينفّذ الأمر وحده — والبقية تصمت.
+- 🛡️ **حماية مطلقة**: صور المجموعات والكنيات وأسماء الجروبات — أي شخص يغيّرها تُعاد تلقائياً.
+- 📰 **جرايد حرب**: رسائل فنية ضخمة تُرسل بشكل مستمر مع محاكاة الكتابة البشرية.
+- 🎵 **موسيقى فورية**: اكتب اسم الأغنية، ويحمّلها من يوتيوب ويرسلها كـ MP3 في الجروب.
+- 🤖 **مساعد ذكي**: زيد يرد على المنشن ويرحّب بالأعضاء الجدد.
+- 🩺 **لا ينام أبداً**: إعادة اتصال تلقائية، مراقبة ذاكرة، وفحص صحة على Railway.
 
 ---
 
@@ -89,7 +77,7 @@ and runs every command in Arabic — all accounts run at once on Railway.
 | الأمر | ماذا يفعل |
 |---|---|
 | `كاتش مستر` | يغيّر كنية **كل أعضاء المجموعة** إلى الاسم المطلوب، ويحميها: أي شخص يغيّر كنيته ستعود له تلقائياً. 🛡️ |
-| `جروب 6|9 اسم المجموعة` | يغيّر **اسم المجموعة** مع حماية مؤجلة: يعيده تلقائياً بعد مدة عشوائية بين **6 و9 ثوانٍ**. |
+| `جروب 6\|9 اسم المجموعة` | يغيّر **اسم المجموعة** مع حماية مؤجلة: يعيده تلقائياً بعد مدة عشوائية بين **6 و9 ثوانٍ**. |
 | `مجموعة الاسم` | يغيّر اسم المجموعة مع حماية **فورية** — أي تغيير يُعاد فوراً. |
 | `حذف كاتش` | يمسح **كل الكنيات** من المجموعة ويوقف حماية كاتش نهائياً. |
 
@@ -97,7 +85,7 @@ and runs every command in Arabic — all accounts run at once on Railway.
 
 | الأمر | ماذا يفعل |
 |---|---|
-| `بانكاي @العضو` | يطرد العضو **ويعيد إضافته كل 4 ثوانٍ** بشكل متكرر — طقس انتحار شخصي متحرك. 🔄 |
+| `بانكاي @العضو` | يطرد العضو **ويعيد إضافته كل 4 ثوانٍ** بشكل متكرر — طقس لا نهائي متحرك. 🔄 |
 | `بانكاي ايقاف` | يوقف الطقس ويترك الضحية يرتاح. |
 
 ### 🎵 الموسيقى
@@ -134,9 +122,16 @@ and runs every command in Arabic — all accounts run at once on Railway.
 2. شغّل البوت — وستدخل كل الحسابات إلى الجروبات المعنية.
 3. أرسل أوامرك في الجروب مباشرة بالعربية — بلا بادئات ولا تعقيد.
 
-### 2️⃣ قاعدة @منشن — السيطرة المطلقة
-- ✍️ **أمر بلا منشن** → **كل الحسابات** تنفّذ الأمر (لديها حالات مستقلة، لا تتداخل أبداً).
-- 🎯 **أمر مع منشن** (`@البوت قصف`) → **البوت المنمّن وحده** ينفّذ الأمر ويتبعه الآخرون بصمت.
+### 2️⃣ الحسابات المتعددة — العقول المتوازية 🧠🧠🧠
+
+هذا أقوى شيء في **ZEDHELLKING**: ليس بوتاً واحداً، بل **جيش**.
+
+- كل حساب فيسبوك تضيفه من لوحة الإدارة يعمل **في نفس الوقت** مع البقية.
+- كل حساب له **حالة مستقلة تماماً**: تثبيت صورته، كاتش خاص به، قصف خاص به،
+  جريدة خاصة به — حساب واحد لا يؤثر على الآخر أبداً، حتى لو كانوا في نفس الجروب.
+- 🔀 **قاعدة المنشن** — من تريد أن يسمعك؟
+  - ✍️ **أمر بلا منشن** (`قصف`) → **كل الحسابات** تنفّذ الأمر (كل واحدة بحالتها الخاصة).
+  - 🎯 **أمر مع منشن** (`@البوت قصف`) → **البوت المنمّن وحده** ينفّذ الأمر، والبقية تصمت.
 
 ### 3️⃣ أمثلة سريعة
 
@@ -147,6 +142,7 @@ and runs every command in Arabic — all accounts run at once on Railway.
 👤 اكتب: كاتش أسطورة      ← كل الأعضاء تُغيّر كنيتهم
 ⚔️ اكتب: بانكاي @احمد     ← طرد وإضافة متكرر
 🎵 اكتب: يوت Shape of You  ← تحميل وإرسال أغنية
+🎯 @البوت الثاني قصف      ← بوت واحد محدد فقط ينفّذ
 ```
 
 ---
@@ -154,6 +150,7 @@ and runs every command in Arabic — all accounts run at once on Railway.
 ## 🚀 الربط مع Railway خطوة بخطوة
 
 ### الخطوة 1 — ارفع المشروع على GitHub
+
 ```bash
 git init
 git add .
@@ -164,17 +161,21 @@ git push -u origin main
 ```
 
 ### الخطوة 2 — أنشئ مشروعاً في Railway
+
 1. ادخل إلى [railway.app](https://railway.app) وسجّل بحساب GitHub.
 2. اضغط **New Project** ← اختر **Deploy from GitHub repo**.
 3. اختر المستودع الذي رفعت إليه المشروع.
 
 ### الخطوة 3 — اختر المجلد الصحيح
+
 بما أن البوت داخل مجلد `bot`:
+
 1. اضغط على **Service** ← **Settings**.
 2. في **Root Directory** اكتب: `bot`
 3. في **Start Command** اكتب: `npm start`
 
 ### الخطوة 4 — أضف متغيرات البيئة
+
 من تبويب **Variables** أضف:
 
 | المتغير | الشرح |
@@ -187,12 +188,14 @@ git push -u origin main
 | `ALERT_THREAD_ID` | (اختياري) معرف الجروب لإرسال التنبيهات |
 
 ### الخطوة 5 — أول نشر 🎉
+
 1. سيتم البناء تلقائياً، وستُثبّت الحزم (بما فيها yt-dlp و ffmpeg تلقائياً).
 2. افتح تبويب **Deployments** لترى سجل التشغيل.
 3. افتح لوحة الإدارة على `رابط-الخدمة/admin-panel.html` لإضافة حسابات فيسبوك.
 4. أضف كوكيز الحساب، وستدخل المجموعات وتشتغل الأوامر فوراً.
 
 ### ⚙️ ميزات إضافية على Railway
+
 - ♻️ **إعادة الاتصال التلقائي**: البوت يعيد المحاولة تلقائياً إذا انقطع.
 - 🩺 **نظام صحة**: Railway يفحص `/health` ويشغّل البوت من جديد إذا توقف.
 - 🔁 **النشر التلقائي**: كل `git push` جديد = إعادة نشر تلقائية.
@@ -203,15 +206,17 @@ git push -u origin main
 
 ```
 bot/
-├── supervisor.js      ← المشرف العام (يشغّل كل شيء)
+├── supervisor.js      ← المشرف العام (يشغّل كل شيء ويعيد تشغيله عند الانهيار)
 ├── index.js           ← نقطة الدخول + ربط الأوامر
-├── accounts-engine.js ← محرك الحسابات المتعددة
+├── accounts-engine.js ← محرك الحسابات المتعددة (كل حساب بعقله المنفصل)
 ├── Commands/          ← كل الأوامر (ملف لكل أمر)
-├── data/              ← الصور المثبتة والجرايد
-└── admin-panel.html   ← لوحة الإدارة
+├── data/              ← الصور المثبتة والجرايد والحسابات المشفّرة
+└── admin-panel.html   ← لوحة الإدارة (إضافة وإدارة الحسابات)
 ```
 
 ---
+
+</div>
 
 <div align="center">
 
@@ -220,6 +225,13 @@ bot/
 👑 ***𝐓𝐡𝐞 𝐇𝐞𝐥𝐥𝐤𝐢𝐧𝐠 𝐈𝐬 𝐀𝐰𝐚𝐤𝐞*** 👑
 
 **🐍═≈≈≈≈≈‗‗‗🔥‗‗‗≈≈≈≈═🐍**
+
+**English:** ZEDHELLKING is a multi-account Facebook Messenger group bot.
+It pins and guards group images, spams stylized "newspapers", protects nicknames
+and group names, auto-replies, downloads YouTube songs, greets new members,
+and runs every command in Arabic — all accounts run at once on Railway.
+
+*The Hellking is awake. The fire never sleeps.* 🔥
 
 </div>
 
