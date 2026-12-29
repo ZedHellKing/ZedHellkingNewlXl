@@ -23,6 +23,37 @@
 
 ---
 
+## 🔥 IGNITION — THE FIRE BANNER 🔥
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&text=ZEDHELLKING&fontSize=70&fontColor=fff&fontAlignY=35&desc=THE%20DARK%20KING%20IS%20AWAKE&descAlignY=60&descSize=20&animation=fadeIn&stroke=ff4d00&strokeWidth=2&fill=fade&gradient=red&gradient=FF4500,FF0000,FF8C00,FFD700&t=ZEDHELLKING-FIRE" alt="ZEDHELLKING fire banner" width="100%" />
+
+<div align="center">
+
+**⚡ Z E D H E L L K I N G ⚡**
+**🖤 𝗧𝗵𝗲 𝗗𝗮𝗿𝗸 𝗞𝗶𝗻𝗴 — 𝗧𝗵𝗲 𝗙𝗶𝗿𝗲 𝗡𝗲𝘃𝗲𝗿 𝗗𝗶𝗲𝘀 🖤**
+
+```
+░F░I░R░E░ ░I░N░ ░T░H░E░ ░D░A░R░K░ 🔥
+   🔥 𝐁𝐔𝐑𝐍 𝐁𝐑𝐈𝐆𝐇𝐓 𝐎𝐑 𝐃𝐎𝐍'𝐓 𝐁𝐔𝐑𝐍 🔥
+        ═══ 🔥 ⚡ 👑 ⚡ 🔥 ═══
+```
+
+![Node.js](https://img.shields.io/badge/Node.js-18%2B-FF4500?style=for-the-badge&logo=node.js&logoColor=white&labelColor=1a1a1a)
+![Messenger](https://img.shields.io/badge/Messenger-Bot-FF0000?style=for-the-badge&logo=messenger&logoColor=white&labelColor=1a1a1a)
+![Railway](https://img.shields.io/badge/Railway-Deployed-FF8C00?style=for-the-badge&logo=railway&logoColor=white&labelColor=1a1a1a)
+![Arabic](https://img.shields.io/badge/Commands-العربية-FFD700?style=for-the-badge&labelColor=1a1a1a)
+
+**English:** ZEDHELLKING is a multi-account Facebook Messenger group bot.
+It pins and guards group images, spams stylized "newspapers", protects nicknames
+and group names, auto-replies, downloads YouTube songs, greets new members,
+and runs every command in Arabic — all accounts run at once on Railway.
+
+*The Hellking is awake. The fire never sleeps.* 🔥
+
+</div>
+
+---
+
 ## ⚔️ مَن هذا الوحش؟
 
 **ZEDHELLKING** هو بوت ماسنجر (Messenger) جماعي أسطوري، يُدار بعدة حسابات في
