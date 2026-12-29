@@ -1,155 +1,146 @@
-<div dir="rtl" align="center">
+<div align="center">
 
-<!-- ═══════════ العنوان الناري ═══════════ -->
+# 🔥 ZEDHELLKING 🔥
 
-# 🔥 ══════════ Z E D H E L L K I N G ══════════ 🔥
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&text=ZEDHELLKING&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=THE%20DARK%20KING%20IS%20AWAKE%20%E2%9A%A1&descAlignY=62&descSize=18&animation=twinkling&stroke=ff4500&strokeWidth=2&fill=fade&gradient=FF4500,FF0000,FF8C00,FFD700" alt="ZEDHELLKING — fire animated banner" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=ZEDHELLKING&fontSize=68&fontColor=ffffff&fontAlignY=38&desc=THE%20DARK%20KING%20IS%20AWAKE%20%E2%9A%A1&descAlignY=62&descSize=18&animation=fadeIn&stroke=ff4500&strokeWidth=2&fill=fade&reversal=false&gradient=FF4500,FF0000,FF8C00" alt="ZEDHELLKING — نار وتوهج" width="100%" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Gothic&size=42&pause=600&color=FF4500&center=true&vCenter=true&repeat=true&width=700&height=70&lines=ZEDHELLKING+%F0%9F%94%A5;THE+HELLKING+IS+AWAKE+%F0%9F%91%91;BURN+BRIGHT+OR+DON%27T+BURN+%E2%9A%A1" alt="ZEDHELLKING animated fire text" />
 
-<!-- الدودة النارية المتحركة — تتزحف بين حروف الاسم وتضيء -->
-
-### 🐍 **الدودة النارية — تزحف بين حروف الاسم وتُضيء** 🐍
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Gothic&size=46&pause=500&color=FF4500&center=true&vCenter=true&multiline=true&repeat=true&width=880&height=130&lines=Z+%F0%9F%90%8D+E+%F0%9F%90%8D+D+%F0%9F%90%8D+H+%F0%9F%90%8D+E+%F0%9F%90%8D+L+%F0%9F%90%8D+L+%F0%9F%90%8D+K+%F0%9F%90%8D+I+%F0%9F%90%8D+N+%F0%9F%90%8D+G;Z+s%E2%80%8B+E+s%E2%80%8B+D+s%E2%80%8B+H+s%E2%80%8B+E+s%E2%80%8B+L+s%E2%80%8B+L+s%E2%80%8B+K+s%E2%80%8B+I+s%E2%80%8B+N+s%E2%80%8B+G;ZEDHELLKING+%F0%9F%94%A5+%F0%9F%94%A5+%F0%9F%94%A5" alt="الدودة النارية تتزحف بين حروف ZEDHELLKING" />
-
-```text
-      🐛 ≺≡≡≡≡≡≡▄▀▀▀▀▀▀▄🔥        ← الدودة تزحف... والنار تشتعل
-       ═════ ≈≈≈≈ ‗‗‗‗‗‗‗‗ ≈≈≈≈ ═════
-𝗭⃰⃝🐍𝗘⃰⃝🐍𝗗⃰⃝🐍𝗛⃰⃝🐍𝗘⃰⃝🐍𝗟⃰⃝🐍𝗟⃰⃝🐍𝗞⃰⃝🐍𝗜⃰⃝🐍𝗡⃰⃝🐍𝗚⃰⃝
-  Z 🐍 E 🐍 D 🐍 H 🐍 E 🐍 L 🐍 L 🐍 K 🐍 I 🐍 N 🐍 G
+<!-- Fire glow strip -->
 ```
-
-### ⚡ 𝕋ℍ𝔼 𝔻𝔸ℝ𝕂 𝕂𝕀ℕ𝔾 𝕀𝕊 𝔸𝕎𝔸𝕂𝔼 ⚡
+🔥═≈≈≈≈≈≈≈‗‗‗‗‗‗🔥 Z E D H E L L K I N G 🔥‗‗‗‗‗‗≈≈≈≈≈≈═🔥
+```
 
 ![Node.js](https://img.shields.io/badge/Node.js-18%2B-FF4500?style=for-the-badge&logo=node.js&logoColor=white&labelColor=1a1a1a)
 ![Messenger](https://img.shields.io/badge/Messenger-Bot-FF0000?style=for-the-badge&logo=messenger&logoColor=white&labelColor=1a1a1a)
 ![Railway](https://img.shields.io/badge/Railway-Deployed-FF8C00?style=for-the-badge&logo=railway&logoColor=white&labelColor=1a1a1a)
-![Arabic](https://img.shields.io/badge/Commands-العربية-FFD700?style=for-the-badge&labelColor=1a1a1a)
+![Commands](https://img.shields.io/badge/Commands-Arabic-FFD700?style=for-the-badge&labelColor=1a1a1a)
 
 </div>
 
 ---
 
-<div dir="rtl">
+## ⚔️ What is ZEDHELLKING?
 
-## ⚔️ مَن هذا الوحش؟
+**ZEDHELLKING** is a legendary multi-account **Facebook Messenger group bot**.
+Run many Facebook accounts at the same time — each one fully independent with
+its own state — and control your groups with Arabic commands: pin and guard the
+group image, spam stylized "newspapers", protect nicknames and group names,
+auto-reply, download YouTube songs, welcome new members, and more.
 
-**ZEDHELLKING** هو بوت ماسنجر (Messenger) جماعي أسطوري، يُدار بعدة حسابات في
-نفس الوقت، كل حساب يحمل قوّته الخاصة وحالته المستقلة. ظهر من جحيم المجموعات
-ليحمي صورها، ويسخر جيوشه، ويرد على الأعداء... بلا رحمة.
+> **The King of Hell Has Returned** 👑
 
-> **𝐓𝐡𝐞 𝐊𝐢𝐧𝐠 𝐨𝐟 𝐇𝐞𝐥𝐥 𝐇𝐚𝐬 𝐑𝐞𝐭𝐮𝐫𝐧𝐞𝐝** 👑
+### ⚡ Key Powers
 
-### 🌟 أبرز قوى الوحش
-
-- 🔢 **حسابات متعددة تُدار بذكاء**: شغّل 15 حساباً أو أكثر في نفس المجموعات — كل حساب له حالته وحالته وحالاته المستقلة تماماً، بلا تداخل ولا صراع.
-- 🎯 **توجيه بالمنشن**: منشن البوت الذي تريد أن ينفّذ الأمر وحده — والبقية تصمت.
-- 🛡️ **حماية مطلقة**: صور المجموعات والكنيات وأسماء الجروبات — أي شخص يغيّرها تُعاد تلقائياً.
-- 📰 **جرايد حرب**: رسائل فنية ضخمة تُرسل بشكل مستمر مع محاكاة الكتابة البشرية.
-- 🎵 **موسيقى فورية**: اكتب اسم الأغنية، ويحمّلها من يوتيوب ويرسلها كـ MP3 في الجروب.
-- 🤖 **مساعد ذكي**: زيد يرد على المنشن ويرحّب بالأعضاء الجدد.
-- 🩺 **لا ينام أبداً**: إعادة اتصال تلقائية، مراقبة ذاكرة، وفحص صحة على Railway.
-
----
-
-## ☠️ جيش الأوامر — كل أمر وماذا يفعل
-
-### 📌 تثبيت الصور
-
-| الأمر | ماذا يفعل |
-|---|---|
-| `تثبيت` | ردّ على أي **صورة** بهذه الكلمة، وستصبح **صورة المجموعة الرسمية**. 🛡️ وستعود تلقائياً بعد **4 ثوانٍ** إذا غيّرها أحد أو حذفها — حماية مطلقة. |
-| `تثبيت ايقاف` | يوقف حماية الصورة المثبتة ويسمح بتغييرها بحرية. |
-
-### 📰 جرايد الحرب
-
-| الأمر | ماذا يفعل |
-|---|---|
-| `قصف` | يبدأ إرسال الجرايد (رسائل فنية كبيرة) في المجموعة بشكل مستمر مع محاكاة الكتابة البشرية. |
-| `قصف ايقاف` | يوقف قصف الجرايد في المجموعة. |
-| `ماهوراغا` | نسخة أذكى من القصف: ترسل جريدة **كلما أرسل أحد رسالة** في المجموعة (بعد انتظار قصير). الوحش يراقب... دائماً. |
-| `ماهوراغا ايقاف` | يوقف وضع ماهوراغا. |
-| `تغير جريدة النص الجديد` | يغيّر نص الجريدة لكل الحسابات في قصف وماهوراغا فوراً. |
-| `<ID البوت> تغير جريدة النص` | يغيّر نص الجريدة **لبوت واحد فقط** (اكتب معرّف البوت أولاً). |
-
-### 👤 تغيير الكنيات والأسماء
-
-| الأمر | ماذا يفعل |
-|---|---|
-| `كاتش مستر` | يغيّر كنية **كل أعضاء المجموعة** إلى الاسم المطلوب، ويحميها: أي شخص يغيّر كنيته ستعود له تلقائياً. 🛡️ |
-| `جروب 6\|9 اسم المجموعة` | يغيّر **اسم المجموعة** مع حماية مؤجلة: يعيده تلقائياً بعد مدة عشوائية بين **6 و9 ثوانٍ**. |
-| `مجموعة الاسم` | يغيّر اسم المجموعة مع حماية **فورية** — أي تغيير يُعاد فوراً. |
-| `حذف كاتش` | يمسح **كل الكنيات** من المجموعة ويوقف حماية كاتش نهائياً. |
-
-### ⚔️ البانكاي — عقاب لا يرحم
-
-| الأمر | ماذا يفعل |
-|---|---|
-| `بانكاي @العضو` | يطرد العضو **ويعيد إضافته كل 4 ثوانٍ** بشكل متكرر — طقس لا نهائي متحرك. 🔄 |
-| `بانكاي ايقاف` | يوقف الطقس ويترك الضحية يرتاح. |
-
-### 🎵 الموسيقى
-
-| الأمر | ماذا يفعل |
-|---|---|
-| `يوت اسم الأغنية` | يبحث في **يوتيوب**، يحمّل الأغنية كـ MP3 ويرسلها في المجموعة مباشرة. |
-| `يوت Imagine Dragons Believer` | مثال جاهز — جرّبه! 🎧 |
-
-### 🤖 المساعد زيد
-
-| الأمر | ماذا يفعل |
-|---|---|
-| `زيد تشغيل` | يفعّل المساعد ذكي زيد: يرد عندما تمنشنه ويُرحّب بالأعضاء الجدد. للمشرفين فقط. |
-| `زيد ايقاف` | يوقف المساعد في المجموعة. |
-
-### 📊 النظام والإعدادات
-
-| الأمر | ماذا يفعل |
-|---|---|
-| `حالة` | يعرض تقريراً كاملاً عن البوت: المعرف، مدة التشغيل، الذاكرة، المعالج، إصدار Node، حالة الاتصال. |
-| `المؤقت` | يفتح قائمة تفاعلية لتغيير **وقت التأخير** بين الجرايد في قصف وماهوراغا (مثل: `2ق` لدقيقتين أو `30ث`). ردّ على الرسالة بالرقم أو الوقت. |
-| `رد كلمة» الرد` | يسجّل ردّاً تلقائياً: عندما يكتب أحدهم "كلمة" يجيب البوت بـ"الرد". |
-| `رد قائمة` | يعرض كل الردود التلقائية المسجلة. |
-| `رد حذف كلمة` | يحذف ردّاً تلقائياً مسجلاً. |
-| `السياجين` | يضيف دفعة واحدة كل الأشخاص الموجودين في ملف `ids.json` إلى المجموعة. 🚪 |
+- 🔢 **Multi-account army** — run 15+ accounts in the same groups, zero interference.
+- 🎯 **Mention routing** — @mention one bot and only that bot executes the command.
+- 🛡️ **Absolute protection** — group image, nicknames and group name are restored automatically if anyone changes them.
+- 📰 **War newspapers** — huge stylized messages sent continuously with human-like typing simulation.
+- 🎵 **Instant music** — type a song name, get it as MP3 in the group.
+- 🤖 **Smart assistant** — "Zed" replies when mentioned and welcomes new members.
+- 🩺 **Never sleeps** — auto-reconnect, memory monitoring, and health checks on Railway.
 
 ---
 
-## 🧠 كيف تستخدم البوت؟
+## ☠️ Commands Reference
 
-### 1️⃣ التشغيل الأولي
-1. ضع كوكيز حساب فيسبوك في لوحة الإدارة (أو ملف APPSTATE).
-2. شغّل البوت — وستدخل كل الحسابات إلى الجروبات المعنية.
-3. أرسل أوامرك في الجروب مباشرة بالعربية — بلا بادئات ولا تعقيد.
+All commands are typed in Arabic directly in the group — no prefixes, no setup.
 
-### 2️⃣ الحسابات المتعددة — العقول المتوازية 🧠🧠🧠
+### 📌 Image Pinning
 
-هذا أقوى شيء في **ZEDHELLKING**: ليس بوتاً واحداً، بل **جيش**.
+| Command (Arabic) | What it does |
+|---|---|
+| `تثبيت` | Reply to any **photo** with this word and it becomes the **official group image**. 🛡️ If anyone changes or deletes it, it is restored automatically after **4 seconds** — absolute protection. |
+| `تثبيت ايقاف` | Stops image protection and allows the group image to be changed freely. |
 
-- كل حساب فيسبوك تضيفه من لوحة الإدارة يعمل **في نفس الوقت** مع البقية.
-- كل حساب له **حالة مستقلة تماماً**: تثبيت صورته، كاتش خاص به، قصف خاص به،
-  جريدة خاصة به — حساب واحد لا يؤثر على الآخر أبداً، حتى لو كانوا في نفس الجروب.
-- 🔀 **قاعدة المنشن** — من تريد أن يسمعك؟
-  - ✍️ **أمر بلا منشن** (`قصف`) → **كل الحسابات** تنفّذ الأمر (كل واحدة بحالتها الخاصة).
-  - 🎯 **أمر مع منشن** (`@البوت قصف`) → **البوت المنمّن وحده** ينفّذ الأمر، والبقية تصمت.
+### 📰 Newspaper Spam
 
-### 3️⃣ أمثلة سريعة
+| Command (Arabic) | What it does |
+|---|---|
+| `قصف` | Starts continuously sending newspapers (large stylized messages) in the group, with human-like typing simulation. |
+| `قصف ايقاف` | Stops the newspaper spam in the group. |
+| `ماهوراغا` | A smarter spam mode: sends a newspaper **every time someone sends a message** in the group (after a short wait). The beast is always watching. |
+| `ماهوراغا ايقاف` | Stops Mahoraga mode. |
+| `تغير جريدة النص` | Changes the newspaper text for **all accounts** — used instantly by both spam modes. |
+| `<botID> تغير جريدة النص` | Changes the newspaper text for **one bot only** (write the bot's ID first). |
+
+### 👤 Nickname & Group Name Control
+
+| Command (Arabic) | What it does |
+|---|---|
+| `كاتش الاسم` | Changes the nickname of **every member** in the group and protects it: if anyone changes their nickname, it is restored automatically. 🛡️ |
+| `جروب 6\|9 الاسم` | Changes the **group name** with delayed protection: restores it automatically after a random delay between **6 and 9 seconds**. |
+| `مجموعة الاسم` | Changes the group name with **instant** protection — any change is reverted immediately. |
+| `حذف كاتش` | Clears **all nicknames** in the group and disables nickname protection completely. |
+
+### ⚔️ Bankai — Relentless Punishment
+
+| Command (Arabic) | What it does |
+|---|---|
+| `بانكاي @العضو` | Kicks the target member and **re-adds them every 4 seconds** in an endless loop. 🔄 |
+| `بانكاي ايقاف` | Stops the loop and lets the victim rest. |
+
+### 🎵 Music
+
+| Command (Arabic) | What it does |
+|---|---|
+| `يوت اسم الأغنية` | Searches **YouTube**, downloads the song as MP3, and sends it straight into the group. |
+| `يوت Imagine Dragons Believer` | Ready-to-try example. 🎧 |
+
+### 🤖 Zed Assistant
+
+| Command (Arabic) | What it does |
+|---|---|
+| `زيد تشغيل` | Enables the smart Zed assistant: it replies when mentioned and welcomes new members. Group admins only. |
+| `زيد ايقاف` | Disables the assistant in the group. |
+
+### 📊 System & Settings
+
+| Command (Arabic) | What it does |
+|---|---|
+| `حالة` | Shows a full status report: bot ID, uptime, RAM, CPU, Node version, connection status. |
+| `المؤقت` | Opens an interactive menu to change the **delay** between newspapers in both spam modes (e.g. `2ق` = 2 minutes, `30ث` = 30 seconds). Reply to the message with your value. |
+| `رد كلمة» الرد` | Registers an auto-reply: when someone types the trigger word, the bot answers with the response. |
+| `رد قائمة` | Lists all registered auto-replies. |
+| `رد حذف كلمة` | Removes an auto-reply. |
+| `السياجين` | Adds everyone listed in the `ids.json` file to the group in one shot. 🚪 |
+
+---
+
+## 🧠 How to Use the Bot
+
+### 1️⃣ First Run
+1. Add Facebook cookies for your account through the admin panel (or the APPSTATE file).
+2. Start the bot — every account joins its groups.
+3. Type commands in Arabic directly in the group. That's it.
+
+### 2️⃣ Multi-Account — Parallel Minds 🧠
+
+This is the strongest power of **ZEDHELLKING**: it's not one bot, it's an **army**.
+
+- Every Facebook account you add via the admin panel runs **at the same time** as the rest.
+- Each account has a **fully independent state**: its own pinned image, its own catch, its own spam loop, its own newspaper — one account never affects another, even inside the same group.
+- 🔀 **Mention rule** — who should obey you?
+  - ✍️ **Command without a mention** (`قصف`) → **every account** executes it (each with its own state).
+  - 🎯 **Command with a mention** (`@البوت قصف`) → **only the mentioned bot** executes it; the others stay silent.
+
+### 3️⃣ Quick Examples
 
 ```text
-📌 ردّ على صورة في الجروب بكلمة: تثبيت
-📰 اكتب: قصف              ← يبدأ إرسال الجرايد
-📰 اكتب: قصف ايقاف        ← يتوقف
-👤 اكتب: كاتش أسطورة      ← كل الأعضاء تُغيّر كنيتهم
-⚔️ اكتب: بانكاي @احمد     ← طرد وإضافة متكرر
-🎵 اكتب: يوت Shape of You  ← تحميل وإرسال أغنية
-🎯 @البوت الثاني قصف      ← بوت واحد محدد فقط ينفّذ
+📌 Reply to a photo in the group with: تثبيت
+📰 Type: قصف               → starts the newspaper spam
+📰 Type: قصف ايقاف         → stops it
+👤 Type: كاتش أسطورة       → renames every member
+⚔️ Type: بانكاي @احمد      → kick & re-add loop
+🎵 Type: يوت Shape of You   → downloads and sends the song
+🎯 Type: @البوت الثاني قصف → only that one bot executes
 ```
 
 ---
 
-## 🚀 الربط مع Railway خطوة بخطوة
+## 🚀 Deploying to Railway — Step by Step
 
-### الخطوة 1 — ارفع المشروع على GitHub
+### Step 1 — Push the project to GitHub
 
 ```bash
 git init
@@ -160,63 +151,61 @@ git remote add origin https://github.com/USERNAME/REPO_NAME.git
 git push -u origin main
 ```
 
-### الخطوة 2 — أنشئ مشروعاً في Railway
+### Step 2 — Create a Railway project
 
-1. ادخل إلى [railway.app](https://railway.app) وسجّل بحساب GitHub.
-2. اضغط **New Project** ← اختر **Deploy from GitHub repo**.
-3. اختر المستودع الذي رفعت إليه المشروع.
+1. Go to [railway.app](https://railway.app) and sign in with GitHub.
+2. Click **New Project** → **Deploy from GitHub repo**.
+3. Pick the repository you just pushed to.
 
-### الخطوة 3 — اختر المجلد الصحيح
+### Step 3 — Point Railway at the bot folder
 
-بما أن البوت داخل مجلد `bot`:
+The bot lives inside the `bot` folder:
 
-1. اضغط على **Service** ← **Settings**.
-2. في **Root Directory** اكتب: `bot`
-3. في **Start Command** اكتب: `npm start`
+1. Open your **Service** → **Settings**.
+2. Set **Root Directory** to: `bot`
+3. Set **Start Command** to: `npm start`
 
-### الخطوة 4 — أضف متغيرات البيئة
+### Step 4 — Add environment variables
 
-من تبويب **Variables** أضف:
+From the **Variables** tab add:
 
-| المتغير | الشرح |
+| Variable | Purpose |
 |---|---|
-| `PORT` | البورت (تلقائي على Railway، لكن اضبطه إذا لزم: `3000`) |
-| `BOT_ADMIN_TOKEN` | كلمة سر لوحة الإدارة (16 حرفاً على الأقل) |
-| `COOKIE_PANEL_PASSWORD` | كلمة سر صفحة الكوكيز (16 حرفاً على الأقل) |
-| `PUBLIC_BASE_URL` | رابط الخدمة العام (مثل: `https://your-app.up.railway.app`) |
-| `KEEP_ALIVE_ENABLED` | `true` لتفعيل الإبقاء على الاتصال حياً |
-| `ALERT_THREAD_ID` | (اختياري) معرف الجروب لإرسال التنبيهات |
+| `PORT` | Port (automatic on Railway; set to `3000` if needed) |
+| `BOT_ADMIN_TOKEN` | Admin panel password (at least 16 characters) |
+| `COOKIE_PANEL_PASSWORD` | Cookies page password (at least 16 characters) |
+| `PUBLIC_BASE_URL` | Public URL of the service (e.g. `https://your-app.up.railway.app`) |
+| `KEEP_ALIVE_ENABLED` | `true` to keep the connection alive |
+| `ALERT_THREAD_ID` | (Optional) group ID for alerts |
 
-### الخطوة 5 — أول نشر 🎉
+### Step 5 — First deploy 🎉
 
-1. سيتم البناء تلقائياً، وستُثبّت الحزم (بما فيها yt-dlp و ffmpeg تلقائياً).
-2. افتح تبويب **Deployments** لترى سجل التشغيل.
-3. افتح لوحة الإدارة على `رابط-الخدمة/admin-panel.html` لإضافة حسابات فيسبوك.
-4. أضف كوكيز الحساب، وستدخل المجموعات وتشتغل الأوامر فوراً.
+1. Railway builds automatically and installs everything (yt-dlp and ffmpeg come with the packages — no manual setup).
+2. Open the **Deployments** tab to watch the logs.
+3. Open the admin panel at `your-service-url/admin-panel.html` to add Facebook accounts.
+4. Add the account cookies — the bot joins the groups and every command works instantly.
 
-### ⚙️ ميزات إضافية على Railway
+### ⚙️ Railway extras
 
-- ♻️ **إعادة الاتصال التلقائي**: البوت يعيد المحاولة تلقائياً إذا انقطع.
-- 🩺 **نظام صحة**: Railway يفحص `/health` ويشغّل البوت من جديد إذا توقف.
-- 🔁 **النشر التلقائي**: كل `git push` جديد = إعادة نشر تلقائية.
+- ♻️ **Auto-reconnect**: the bot retries automatically if the connection drops.
+- 🩺 **Health checks**: Railway pings `/health` and restarts the service if it dies.
+- 🔁 **Auto-deploys**: every `git push` = automatic redeploy.
 
 ---
 
-## 🩸 هيكل المشروع
+## 🩸 Project Structure
 
 ```
 bot/
-├── supervisor.js      ← المشرف العام (يشغّل كل شيء ويعيد تشغيله عند الانهيار)
-├── index.js           ← نقطة الدخول + ربط الأوامر
-├── accounts-engine.js ← محرك الحسابات المتعددة (كل حساب بعقله المنفصل)
-├── Commands/          ← كل الأوامر (ملف لكل أمر)
-├── data/              ← الصور المثبتة والجرايد والحسابات المشفّرة
-└── admin-panel.html   ← لوحة الإدارة (إضافة وإدارة الحسابات)
+├── supervisor.js      ← Oversees everything and restarts on crashes
+├── index.js           ← Entry point + command wiring
+├── accounts-engine.js ← Multi-account engine (each account is its own mind)
+├── Commands/          ← All commands (one file per command)
+├── data/              ← Pinned images, newspapers, encrypted accounts
+└── admin-panel.html   ← Admin panel (add and manage accounts)
 ```
 
 ---
-
-</div>
 
 <div align="center">
 
@@ -224,15 +213,8 @@ bot/
 
 👑 ***𝐓𝐡𝐞 𝐇𝐞𝐥𝐥𝐤𝐢𝐧𝐠 𝐈𝐬 𝐀𝐰𝐚𝐤𝐞*** 👑
 
-**🐍═≈≈≈≈≈‗‗‗🔥‗‗‗≈≈≈≈═🐍**
-
-**English:** ZEDHELLKING is a multi-account Facebook Messenger group bot.
-It pins and guards group images, spams stylized "newspapers", protects nicknames
-and group names, auto-replies, downloads YouTube songs, greets new members,
-and runs every command in Arabic — all accounts run at once on Railway.
+**🔥═≈≈≈≈≈‗‗‗🐍‗‗‗≈≈≈≈═🔥**
 
 *The Hellking is awake. The fire never sleeps.* 🔥
-
-</div>
 
 </div>
